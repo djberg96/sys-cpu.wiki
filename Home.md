@@ -36,3 +36,10 @@ The CPU.freq method is not supported on OS X.
 
 Also, the CPU.model method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
 
+### Windows
+The Windows version of this library supports the standard CPU methods and adds the CPU.type and CPU.processors methods. The CPU.type methods merely returns the CPU type (brand), while CPU.processors yields a struct containing more detailed information, derived from the Win32_Processor WMI class, than the standard methods do.
+<pre>
+puts CPU.type                 # CPU brand/type.
+CPU.processors{ |cpu| p cpu } # Display full information for each processor.
+</pre>
+
