@@ -22,7 +22,7 @@ puts CPU.cpu_type     # The CPU architecture.
 puts CPU.fpu_type     # The type of floating point unit, if any.
 </pre>
 
-The CPU.architecture and CPU.machine methods are not supported on Solaris.
+The _CPU.architecture_ and _CPU.machine_ methods are not supported on Solaris.
 
 ### HP-UX
 <pre>
