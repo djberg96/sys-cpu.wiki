@@ -34,7 +34,7 @@ The _CPU.model_ and _CPU.machine_ methods are not supported on HP-UX.
 ### OS X
 The _CPU.freq_ method is not supported on OS X.
 
-Also, the CPU.model method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
+Also, the _CPU.model_ method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
 
 ### Windows
 The Windows version of this library supports the standard CPU methods and adds the _CPU.type_ and _CPU.processors_ methods. The _CPU.type_ methods merely returns the CPU type (brand), while _CPU.processors_ yields a struct containing more detailed information, derived from the Win32_Processor WMI class, than the standard methods do.
