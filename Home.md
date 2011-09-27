@@ -29,22 +29,22 @@ The CPU.architecture and CPU.machine methods are not supported on Solaris.
 puts CPU.num_active_cpu # The number of active processors on the system.
 </pre>
 
-The CPU.model and CPU.machine methods are not supported on HP-UX.
+The _CPU.model_ and _CPU.machine_ methods are not supported on HP-UX.
 
 ### OS X
-The CPU.freq method is not supported on OS X.
+The _CPU.freq_ method is not supported on OS X.
 
 Also, the CPU.model method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
 
 ### Windows
-The Windows version of this library supports the standard CPU methods and adds the CPU.type and CPU.processors methods. The CPU.type methods merely returns the CPU type (brand), while CPU.processors yields a struct containing more detailed information, derived from the Win32_Processor WMI class, than the standard methods do.
+The Windows version of this library supports the standard CPU methods and adds the _CPU.type_ and _CPU.processors_ methods. The _CPU.type_ methods merely returns the CPU type (brand), while _CPU.processors_ yields a struct containing more detailed information, derived from the Win32_Processor WMI class, than the standard methods do.
 <pre>
 puts CPU.type                 # CPU brand/type.
 CPU.processors{ |cpu| p cpu } # Display full information for each processor.
 </pre>
 
 ### Linux
-The methods available on Linux are mostly derived from the available information in /proc/cpuinfo. Below is some sample code to see all available information. The Linux version also adds the CPU.cpu_stats method.
+The methods available on Linux are mostly derived from the available information in /proc/cpuinfo. Below is some sample code to see all available information. The Linux version also adds the _CPU.cpu_stats_ method.
 <pre>
 p CPU.cpu_stats
 
