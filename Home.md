@@ -43,3 +43,14 @@ puts CPU.type                 # CPU brand/type.
 CPU.processors{ |cpu| p cpu } # Display full information for each processor.
 </pre>
 
+### Linux
+The methods available on Linux are mostly derived from the available information in /proc/cpuinfo. Below is some sample code to see all available information. The Linux version also adds the CPU.cpu_stats method.
+<pre>
+p CPU.cpu_stats
+
+CPU.processors{ |cs|
+  cs.members.each{ |m|
+    puts "#{m}: " + cs[m].to_s
+  }
+}
+</pre>
