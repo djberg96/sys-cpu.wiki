@@ -20,14 +20,14 @@ puts CPU.num_cpu      # Number of CPU's (cores).
 The _CPU.model_ method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
 
 ### Windows
-The Windows version of this library supports the standard CPU methods and adds the _CPU.type_ and _CPU.processors_ methods. The _CPU.type_ methods merely returns the CPU type (brand), while _CPU.processors_ yields a struct containing more detailed information, derived from the Win32_Processor WMI class, than the standard methods do.
+The Windows version of this library supports the standard CPU methods and adds the _CPU.type_ and _CPU.processors_ methods. The _CPU.type_ methods merely returns the CPU type (brand), while _CPU.processors_ yields a struct containing more detailed information, derived from the `Win32_Processor` WMI class, than the standard methods do.
 ```ruby
 puts CPU.type                 # CPU brand/type.
 CPU.processors{ |cpu| p cpu } # Display full information for each processor.
 ```
 
 ### Linux
-The methods available on Linux are mostly derived from the available information in /proc/cpuinfo. Below is some sample code to see all available information. The Linux version also adds the _CPU.cpu_stats_ method.
+The methods available on Linux are mostly derived from the available information in `/proc/cpuinfo`. Below is some sample code to see all available information. The Linux version also adds the _CPU.cpu_stats_ method.
 ```ruby
 p CPU.cpu_stats
 
