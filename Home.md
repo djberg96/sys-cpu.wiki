@@ -15,24 +15,6 @@ puts CPU.machine      # CPU class. May be identical to architecture.
 puts CPU.num_cpu      # Number of CPU's (cores).
 ```
 
-### Solaris
-```ruby
-puts CPU.state(0)     # The state of CPU 0 (the default if no arg is provided).
-puts CPU.cpu_type     # The CPU architecture.
-puts CPU.fpu_type     # The type of floating point unit, if any.
-```
-
-The _CPU.architecture_ and _CPU.machine_ methods are not supported on Solaris.
-
-Note that Solaris support may be dropped in a future version since it's all but dead at this point.
-
-### HP-UX
-```ruby
-puts CPU.num_active_cpu # The number of active processors on the system.
-```
-
-The _CPU.model_ and _CPU.machine_ methods are not supported on HP-UX.
-
 ### OS X
 
 The _CPU.model_ method doesn't seem to necessarily refer to the model of the CPU so much as the overall hardware model.
@@ -55,3 +37,21 @@ CPU.processors{ |cs|
   }
 }
 ```
+
+### HP-UX
+```ruby
+puts CPU.num_active_cpu # The number of active processors on the system.
+```
+
+The _CPU.model_ and _CPU.machine_ methods are not supported on HP-UX.
+
+### Solaris
+```ruby
+puts CPU.state(0)     # The state of CPU 0 (the default if no arg is provided).
+puts CPU.cpu_type     # The CPU architecture.
+puts CPU.fpu_type     # The type of floating point unit, if any.
+```
+
+The _CPU.architecture_ and _CPU.machine_ methods are not supported on Solaris.
+
+Note that Solaris support may be dropped in a future version since it's all but dead at this point.
