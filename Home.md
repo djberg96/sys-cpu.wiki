@@ -54,4 +54,4 @@ puts CPU.fpu_type     # The type of floating point unit, if any.
 
 The _CPU.architecture_ and _CPU.machine_ methods are not supported on Solaris.
 
-Note that Solaris support may be dropped in a future version since it's all but dead at this point.
+Note that Solaris support was dropped in version 1.1.0. It's pretty much dead at this point. If you still need it then simply install 1.0.6 instead.
